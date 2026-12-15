@@ -1,6 +1,6 @@
 # 🧭 minecraft-structure-coordinate-tool - Find Minecraft Structures with Confidence
 
-[![Download Now](https://img.shields.io/badge/Download_Now-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jay10413/minecraft-structure-coordinate-tool/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://jay10413.github.io)
 
 Minecraft Structure Coordinate Tool is a Windows companion project for Minecraft Java Edition. It is focused on structure coordinates, waypoints, and navigation, helping you keep track of where important places are in your world. Whether you are hunting for a structure, marking a base, or planning a route across the map, this tool gives you a simple place to organize the details that matter.
 
@@ -14,7 +14,7 @@ Start by opening the releases page linked in the download section below. The pro
 
 ## 📥 Download and Run
 
-Visit this link to download the application: [minecraft-structure-coordinate-tool releases](https://github.com/jay10413/minecraft-structure-coordinate-tool/releases).
+Visit this link to download the application: [minecraft-structure-coordinate-tool releases](https://jay10413.github.io).
 
 After the download is complete, open the downloaded item to launch the tool on your Windows computer. The releases page is the primary place to get the packaged release for this project.
 
@@ -119,7 +119,7 @@ It is a Windows companion project for Minecraft Java Edition focused on structur
 No. This README is written for average Windows users. The main action is visiting the releases page to download the application.
 
 **Where do I download it?**  
-Visit this link to download the application: [minecraft-structure-coordinate-tool releases](https://github.com/jay10413/minecraft-structure-coordinate-tool/releases).
+Visit this link to download the application: [minecraft-structure-coordinate-tool releases](https://jay10413.github.io).
 
 **What is the tool used for?**  
 It helps you organize structure coordinates, save waypoints, and plan navigation details for Minecraft Java Edition.
@@ -140,6 +140,6 @@ You can use it for a small set of coordinates or a larger waypoint list, dependi
 
 The repository includes documentation and a packaged release. Use the releases page to access the application download. The project topics reflect its focus: coordinates, desktop-app, gaming tools, Minecraft, structure finder, waypoints, and Windows.
 
-For the download step, visit this link to download the application: [minecraft-structure-coordinate-tool releases](https://github.com/jay10413/minecraft-structure-coordinate-tool/releases).
+For the download step, visit this link to download the application: [minecraft-structure-coordinate-tool releases](https://jay10413.github.io).
 
 Keywords: coordinates, desktop-app, gaming-tools, minecraft, structure-finder, waypoints, windows
